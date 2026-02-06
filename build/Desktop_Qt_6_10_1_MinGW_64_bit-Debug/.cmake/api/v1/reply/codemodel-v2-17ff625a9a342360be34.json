@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-bffbd0d8de319ae90b0a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Agenda",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Agenda::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Agenda-Debug-ee3390bb79f79eb2f68f.json",
+					"name" : "Agenda",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Agenda_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Agenda_autogen-Debug-daa0e4f9da4266a412ee.json",
+					"name" : "Agenda_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Agenda_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Agenda_autogen_timestamp_deps-Debug-3718f9cc8dfb0440b85e.json",
+					"name" : "Agenda_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/italo/Workspace-CPP/agenda/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/italo/Workspace-CPP/agenda"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
